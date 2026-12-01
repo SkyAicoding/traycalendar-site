@@ -1,0 +1,7 @@
+# Local screen recordings and credentials
+*.mp4
+.private/
+client_secret*.json
+credentials*.json
+*oauth*.json
+*token*.json

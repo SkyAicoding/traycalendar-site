@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="큰 달력 · TrayCalendar는 Windows 작업표시줄에서 Google 캘린더를 열어 여러 계정의 일정을 확인하고 관리하는 앱입니다.">
+  <title>큰 달력 · TrayCalendar</title>
+  <link rel="icon" href="calendar.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="nav wrap">
+    <a href="./" class="brand"><img src="calendar.png" alt="" width="36" height="36">큰 달력<span>TrayCalendar</span></a>
+    <nav aria-label="주 메뉴"><a href="#features">주요 기능</a><a href="privacy/">개인정보처리방침</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-copy">
+        <p class="kicker">WINDOWS용 GOOGLE 캘린더</p>
+        <h1 id="hero-title">작업표시줄에서<br>한눈에 보는 일정</h1>
+        <p class="intro">여러 Google 계정의 일정을 한곳에 모아 월간 달력이나 일정 목록으로 열어보세요.</p>
+        <a class="pill" href="#preview">달력 미리보기</a>
+      </div>
+      <figure class="wrap product" id="preview">
+        <div class="wordmark" aria-hidden="true">TRAYCALENDAR</div>
+        <div class="desk">
+          <div class="window">
+            <div class="window-bar"><b><img src="calendar.png" alt="" width="20" height="20"> 큰 달력</b><span class="sample">예시 일정</span></div>
+            <div class="calendar-header">
+              <strong>2026년 12월</strong>
+              <fieldset class="modes">
+                <legend class="sr-only">미리보기 방식</legend>
+                <label><input type="radio" name="mode" value="month" checked><span>월간</span></label>
+                <label><input type="radio" name="mode" value="list"><span>일정 목록</span></label>
+              </fieldset>
+            </div>
+            <div class="screen">
+              <div id="month">
+                <table class="month">
+                  <caption class="sr-only">2026년 12월 월간 미리보기</caption>
+                  <thead><tr><th scope="col">일</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th><th scope="col">토</th></tr></thead>
+                  <tbody>
+                    <tr><td class="faint">29</td><td class="faint">30</td><td>1<span class="event blue">09:30 팀 미팅</span></td><td>2</td><td>3</td><td>4<span class="event green">종일 마감</span></td><td>5</td></tr>
+                    <tr><td>6</td><td>7</td><td>8<span class="event blue">10:00 업무 회의</span></td><td>9</td><td class="selected">10<span class="event green">13:40 자료 검토</span><span class="event blue">18:00 출장</span></td><td>11<span class="event blue">출장 계속</span></td><td>12<span class="event blue">출장 종료</span></td></tr>
+                    <tr><td>13</td><td>14<span class="event green">종일 자료 제출</span></td><td>15</td><td>16</td><td>17</td><td>18<span class="event blue">11:00 일정 검토</span></td><td>19</td></tr>
+                    <tr><td>20</td><td>21</td><td>22<span class="event green">14:00 인터뷰</span></td><td>23</td><td>24</td><td>25</td><td>26</td></tr>
+                    <tr><td>27</td><td>28</td><td>29</td><td>30</td><td>31<span class="event blue">16:00 월말 정리</span></td><td class="faint">1</td><td class="faint">2</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div id="list" hidden>
+                <ul class="agenda" aria-label="2026년 12월 예시 일정 목록">
+                  <li><time datetime="2026-12-01">12.01</time><span>09:30</span><b><i class="blue"></i>팀 미팅</b></li>
+                  <li><time datetime="2026-12-04">12.04</time><span>종일</span><b><i class="green"></i>마감</b></li>
+                  <li><time datetime="2026-12-08">12.08</time><span>10:00</span><b><i class="blue"></i>업무 회의</b></li>
+                  <li><time datetime="2026-12-10">12.10</time><span>13:40</span><b><i class="green"></i>자료 검토</b></li>
+                  <li><time datetime="2026-12-10">12.10</time><span>18:00</span><b><i class="blue"></i>출장 · 12일까지</b></li>
+                  <li><time datetime="2026-12-14">12.14</time><span>종일</span><b><i class="green"></i>자료 제출</b></li>
+                  <li><time datetime="2026-12-18">12.18</time><span>11:00</span><b><i class="blue"></i>일정 검토</b></li>
+                  <li><time datetime="2026-12-22">12.22</time><span>14:00</span><b><i class="green"></i>인터뷰</b></li>
+                  <li><time datetime="2026-12-31">12.31</time><span>16:00</span><b><i class="blue"></i>월말 정리</b></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="device-lip" aria-hidden="true"></div>
+        </div>
+        <figcaption>샘플 일정으로 월간 보기와 일정 목록을 전환할 수 있습니다.</figcaption>
+      </figure>
+    </section>
+    <section class="wrap details" id="features">
+      <h2>큰 달력으로 할 수 있는 일</h2>
+      <dl>
+        <div><dt>여러 계정의 일정을 한곳에서</dt><dd>업무와 개인 Google 계정을 연결하고 보고 싶은 캘린더만 선택합니다.</dd></div>
+        <div><dt>월간 달력과 일정 목록</dt><dd>하루와 여러 날 일정을 시작 시각 순으로 보고, 목록에서는 날짜 범위 입력 없이 이전과 이후 일정을 찾아갑니다.</dd></div>
+        <div><dt>일정 작성과 초대</dt><dd>일정을 추가·수정하고 이메일로 참석자를 초대합니다. 필요한 경우 메모에 이미지를 첨부합니다.</dd></div>
+      </dl>
+    </section>
+    <section class="wrap start" id="start">
+      <h2>큰 달력 열기</h2>
+      <p>Windows에서 앱을 실행한 뒤 작업표시줄의 날짜·시간이나 트레이 아이콘을 누릅니다. <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd>로도 열 수 있습니다.</p>
+      <p><strong>계정·캘린더 → 계정 추가</strong>에서 Google에 로그인하고 표시할 캘린더를 선택하세요.</p>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>큰 달력 · TrayCalendar</span><a href="privacy/">개인정보처리방침</a></footer>
+</body>
+</html>

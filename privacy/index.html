@@ -15,7 +15,7 @@
   </header>
   <main class="wrap document">
     <h1>개인정보처리방침</h1>
-    <p class="effective">시행일 <time datetime="2026-12-01">2026년 12월 1일</time></p>
+    <p class="effective">시행일 <time datetime="2026-12-07">2026년 12월 7일</time></p>
     <p class="policy-intro">큰 달력(TrayCalendar)은 사용자가 연결한 Google 계정의 캘린더를 Windows에서 표시하고 관리하는 앱입니다. 이 방침은 앱과 홈페이지의 데이터 처리를 설명합니다.</p>
     <section aria-labelledby="data"><h2 id="data">접근하는 데이터와 이용 목적</h2>
       <dl>
@@ -29,6 +29,22 @@
       <p>앱은 계정 설정, 갱신 토큰, 최근 초대 정보 및 일정 캐시를 Windows 사용자별 저장소에 보관하고 Windows DPAPI로 암호화합니다. 일정 캐시는 동기화 및 캐시 관리 과정에서 갱신하거나 정리합니다. 연결 설정과 최근 초대는 계정을 앱에서 제거할 때까지 로컬에 보관합니다. 사용자가 Drive에 저장한 파일은 Drive에서 직접 삭제할 때까지 남을 수 있습니다.</p>
       <p>Google API 요청은 암호화된 HTTPS 연결로 전송합니다. 앱은 해당 Google 사용자 데이터를 개발자 서버로 수집하거나 판매하지 않으며 광고에 사용하지 않습니다. 사용자가 일정을 공유하거나 초대를 보내면 Google 캘린더의 공유 권한과 초대 설정에 따라 상대방에게 전달됩니다.</p>
       <p>Google API로 받은 정보의 사용 및 다른 앱으로의 전송은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>의 제한적 사용 요건을 준수합니다.</p>
+    </section>
+    <section aria-labelledby="google-data-sharing"><h2 id="google-data-sharing">Google 사용자 데이터를 공유·전송·공개하는 대상</h2>
+      <dl>
+        <div><dt>Google의 로그인, 캘린더, 연락처, Drive 서비스</dt><dd>앱은 사용자가 동의한 기능을 제공하기 위해 Windows PC에서 Google API에 직접 연결합니다. Google 로그인 및 토큰 갱신에는 Google 인증 서비스를 사용합니다. 일정 조회와 변경에는 Google 캘린더를, 사용자가 요청한 연락처 가져오기에는 Google People API를 사용합니다. 이미지 첨부 또는 Drive 주소록 동기화를 사용할 때는 선택한 이미지나 동기화 대상 주소록의 이름·이메일을 연결한 계정의 Drive에 저장합니다. 동기화한 주소록은 같은 Google 계정을 연결한 다른 PC의 앱에서 읽을 수 있습니다.</dd></div>
+        <div><dt>일정 참석자와 공유 캘린더에 접근 권한이 있는 사람</dt><dd>사용자가 초대할 이메일을 선택하거나 초대가 있는 일정을 수정·삭제하면, 앱은 Google 캘린더에 초대 또는 변경 알림을 요청합니다. 초대받은 참석자와 공유 캘린더 열람자는 Google 캘린더의 공유 권한과 일정 공개 범위에 따라 제목, 날짜와 시간, 장소, 설명, 첨부 링크 등 해당 일정 정보를 볼 수 있습니다. 가져온 연락처의 이메일은 사용자가 그 사람을 참석자로 선택한 경우 초대 주소로 Google 캘린더에 전송됩니다.</dd></div>
+        <div><dt>Drive 파일에 열람 권한이 있는 사람</dt><dd>첨부 링크는 Google 캘린더 일정에 저장됩니다. 이미지와 동기화된 주소록 파일을 열 수 있는 사람은 Google Drive의 파일과 폴더 공유 권한에 따라 결정됩니다. 앱은 파일을 업로드하거나 링크를 일정에 추가할 때 Drive 공유 권한을 변경하지 않습니다.</dd></div>
+      </dl>
+      <p>앱은 위에 설명한 기능을 위해서만 Google 사용자 데이터를 전송합니다. 개발자 서버, 광고 사업자, 분석 서비스, 데이터 중개업체에는 Google 사용자 데이터를 제공하지 않습니다.</p>
+    </section>
+    <section lang="en" aria-labelledby="google-data-sharing-en"><h2 id="google-data-sharing-en">Who receives Google user data</h2>
+      <dl>
+        <div><dt>Google services</dt><dd>TrayCalendar connects directly from the user's PC to Google sign-in and OAuth for authentication and token renewal, Google Calendar for reading and managing events, and the Google People API when the user requests a contacts import. When the user uses image attachments or Drive address book sync, the app stores the selected images or the names and email addresses in the synced address book in the connected user's Google Drive. The app can read the synced address book on other PCs connected to the same Google account.</dd></div>
+        <div><dt>Event guests and people with access to a shared calendar</dt><dd>When the user adds guests or changes or deletes an event with attendees, the app asks Google Calendar to send invitations or updates. Recipients can see event information such as its title, date and time, location, description, and attachment links according to the event's visibility and the calendar's access permissions. An imported contact's email address is sent to Google Calendar as an invitee address when the user selects that contact as a guest.</dd></div>
+        <div><dt>People with access to the Drive file</dt><dd>TrayCalendar saves an attachment link with the Google Calendar event. Access to the image or synced address book file follows the Google Drive sharing permissions of the file and its folder. Uploading a file or adding an attachment link does not change those permissions.</dd></div>
+      </dl>
+      <p>TrayCalendar transfers Google user data only for the features described above. It does not transfer Google user data to a developer server, advertising providers, analytics services, or data brokers.</p>
     </section>
     <section aria-labelledby="control"><h2 id="control">권한 철회와 데이터 삭제</h2>
       <ol>
